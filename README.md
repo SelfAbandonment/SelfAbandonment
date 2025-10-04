@@ -1,5 +1,12 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);欢迎来到我的主页!&center=true&size=27)](https://git.io/typing-svg)
+<div align="center">
 
+  
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);欢迎唠叨我的主页!&center=true&size=27)](https://git.io/typing-svg)
+  
+  <img src="https://cdn.yuna0x0.com/yuna/img/72408310_p5.webp" alt="Banner" width="65%">
+
+  <div>&nbsp;</div>
+</div>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=anka-afk&show_icons=true&theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true" height="150" alt="stats graph" />
