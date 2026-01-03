@@ -8,14 +8,6 @@
   <div>&nbsp;</div>
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anka-afk&show_icons=true&theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anka-afk&layout=compact&hide_border=true&theme=ambient_gradient" height="150" alt="languages graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anka-afk&theme=onedark&column=7&row=1&margin-w=15&margin-h=15&no-frame=true" alt="trophy" />
-</div>
 
 ## 📊 Current Streak & Activity
 <div align="center">
